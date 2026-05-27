@@ -3,8 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FDD8A902-E3C6-4D0D-AD4A-7C6F886435DA}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FDD8A902-E3C6-4D0D-AD4A-7C6F886435DA}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\middleware\\crudexceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\middleware\\crudexceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\controllers\\crudcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\controllers\\crudcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\services\\crudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\services\\crudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\validation\\dataannotationscrudvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\validation\\dataannotationscrudvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\validation\\icrudvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\validation\\icrudvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\services\\icrudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\services\\icrudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\simplecrudapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|solutionrelative:simplecrudapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\simplecrudapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|solutionrelative:simplecrudapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\simplecrudapp\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|solutionrelative:simplecrudapp\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\simplecrudapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCCAC7B-A50F-4F28-AEC3-EB7E14ED0FF4}|SimpleCrudApp\\SimpleCrudApp.csproj|solutionrelative:simplecrudapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\repositories\\efcorecrudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\repositories\\efcorecrudrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\querying\\icrudqueryadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\querying\\icrudqueryadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|c:\\users\\s_fed\\source\\repos\\crudlibrary\\crudlibrary\\querying\\defaultcrudqueryadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C2A091C-C896-F3EF-DF87-E895AAE04D8C}|CrudLibrary\\CrudLibrary.csproj|solutionrelative:crudlibrary\\querying\\defaultcrudqueryadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +62,179 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAnnotationsCrudValidator.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Validation\\DataAnnotationsCrudValidator.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Validation\\DataAnnotationsCrudValidator.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Validation\\DataAnnotationsCrudValidator.cs",
+              "RelativeToolTip": "CrudLibrary\\Validation\\DataAnnotationsCrudValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:25:42.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "SimpleCrudApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "SimpleCrudApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:06:38.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DefaultCrudQueryAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Querying\\DefaultCrudQueryAdapter.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Querying\\DefaultCrudQueryAdapter.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Querying\\DefaultCrudQueryAdapter.cs",
+              "RelativeToolTip": "CrudLibrary\\Querying\\DefaultCrudQueryAdapter.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:10:10.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EfCoreCrudRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Repositories\\EfCoreCrudRepository.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Repositories\\EfCoreCrudRepository.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Repositories\\EfCoreCrudRepository.cs",
+              "RelativeToolTip": "CrudLibrary\\Repositories\\EfCoreCrudRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:09:56.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICrudService.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Services\\ICrudService.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Services\\ICrudService.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Services\\ICrudService.cs",
+              "RelativeToolTip": "CrudLibrary\\Services\\ICrudService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:09:50.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudControllerBase.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Controllers\\CrudControllerBase.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Controllers\\CrudControllerBase.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Controllers\\CrudControllerBase.cs",
+              "RelativeToolTip": "CrudLibrary\\Controllers\\CrudControllerBase.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:04:31.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrudService.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Services\\CrudService.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Services\\CrudService.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Services\\CrudService.cs",
+              "RelativeToolTip": "CrudLibrary\\Services\\CrudService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAApwC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:19:39.203Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Class1.cs",
-              "RelativeDocumentMoniker": "CrudLibrary\\Class1.cs",
-              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Class1.cs",
-              "RelativeToolTip": "CrudLibrary\\Class1.cs",
+              "Title": "CrudExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Middleware\\CrudExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Middleware\\CrudExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Middleware\\CrudExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "CrudLibrary\\Middleware\\CrudExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:12:05.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICrudQueryAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Querying\\ICrudQueryAdapter.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Querying\\ICrudQueryAdapter.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Querying\\ICrudQueryAdapter.cs",
+              "RelativeToolTip": "CrudLibrary\\Querying\\ICrudQueryAdapter.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-27T12:30:54.657Z",
+              "WhenOpened": "2026-05-27T13:10:18.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleCrudApp\\Program.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Program.cs",
+              "RelativeToolTip": "SimpleCrudApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:01:44.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICrudValidator.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Validation\\ICrudValidator.cs",
+              "RelativeDocumentMoniker": "CrudLibrary\\Validation\\ICrudValidator.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\CrudLibrary\\Validation\\ICrudValidator.cs",
+              "RelativeToolTip": "CrudLibrary\\Validation\\ICrudValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T13:09:25.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SimpleCrudApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SimpleCrudApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:10:53.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Domain\\Product.cs",
+              "RelativeDocumentMoniker": "SimpleCrudApp\\Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\s_fed\\source\\repos\\CrudLibrary\\SimpleCrudApp\\Domain\\Product.cs",
+              "RelativeToolTip": "SimpleCrudApp\\Domain\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:11:13.391Z",
               "EditorCaption": ""
             }
           ]

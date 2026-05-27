@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="CrudLibrary/CrudLibrary.csproj" />
+  <Project Path="SimpleCrudApp/SimpleCrudApp.csproj" Id="dcccac7b-a50f-4f28-aec3-eb7e14ed0ff4" />
 </Solution>

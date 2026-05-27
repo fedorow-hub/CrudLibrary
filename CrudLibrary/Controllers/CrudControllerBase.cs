@@ -27,6 +27,7 @@ public abstract class CrudControllerBase<TKey, TCreateDto, TUpdateDto, TReadDto,
     }
 
     [HttpGet("{id}")]
+    [ActionName(nameof(GetByIdAsync))]
     public virtual async Task<ActionResult<TReadDto>> GetByIdAsync(TKey id, CancellationToken cancellationToken)
     {
         var result = await _service.GetByIdAsync(id, cancellationToken);
